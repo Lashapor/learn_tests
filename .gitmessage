@@ -1,0 +1,28 @@
+# <type>: <description>
+#
+# <body>
+#
+# <footer>
+
+# Type should be one of the following:
+# * build: Changes that affect the build system or external dependencies
+# * chore: Miscellaneous tasks that don't modify src or test files
+# * ci: Changes to the continuous integration configuration files and scripts
+# * docs: Documentation-only changes
+# * feat: A new feature or enhancement to an existing feature
+# * fix: A bug fix that corrects an issue in the code
+# * perf: Changes that improve performance
+# * refactor: Code changes that neither fix a bug nor add a feature, but improve structure
+# * revert: Reverting a previous commit
+# * style: Changes that do not affect the meaning of the code
+# * test: Adding or modifying tests
+
+# Examples:
+# feat: add bubble sort algorithm
+# fix: resolve division by zero error
+# docs: update README with project structure
+# test: add unit tests for math functions
+# refactor: simplify sorting algorithm implementation
+# chore: update .gitignore file
+# build: update TypeScript configuration
+# perf: optimize quick sort performance
